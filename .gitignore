@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Dagster
+.dagster/
+.tmp_dagster_home_*/
+storage/
+history/
+schedules/
+.telemetry/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+profiles.yml
+!**/profiles.example.yml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
